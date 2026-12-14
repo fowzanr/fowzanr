@@ -1,16 +1,33 @@
-## Hi there 👋
+# Fowzan Razak
 
-<!--
-**fowzanr/fowzanr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Design Engineer crafting digital experiences from pixels to production.
 
-Here are some ideas to get you started:
+I bridge the gap between design and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With 6+ years of experience in product design, I enjoy turning complex ideas into simple, intuitive experiences.
+
+Today, I work across design, code and AI to take products from concept to production.
+
+I believe great products aren't just designed. They're built.
+
+---
+
+### A LITTLE ABOUT ME
+
+- 🎨 Passionate about design, interfaces and user experiences.
+- 💻 Building with modern frontend technologies.
+- 🤖 Exploring AI-powered development and intelligent workflows.
+- 🚀 Turning ideas into real-world products.
+- 🧩 Always curious about how things work.
+
+---
+
+### CURRENTLY EXPLORING
+
+AI-assisted development · Design Engineering · Product Architecture · AI Agents
+
+---
+
+### LET'S CONNECT
+
+[Portfolio](https://fowzanrazak.com) · [GitHub](https://github.com/)
