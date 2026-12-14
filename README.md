@@ -2,11 +2,7 @@
 
 ### Design Engineer crafting digital experiences from pixels to production.
 
-I bridge the gap between design and engineering.
-
-With 6+ years of experience in product design, I enjoy turning complex ideas into simple, intuitive experiences.
-
-Today, I work across design, code and AI to take products from concept to production.
+I bridge the gap between design and engineering. With 6+ years of experience in product design, I enjoy turning complex ideas into simple, intuitive experiences. Today, I work across design, code and AI to take products from concept to production.
 
 I believe great products aren't just designed. They're built.
 
