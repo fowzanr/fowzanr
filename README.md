@@ -1,29 +1,23 @@
 # Fowzan Razak
 
-### Design Engineer crafting digital experiences from pixels to production.
+### Forward Deployed Designer · Design Engineer
 
-I bridge the gap between design and engineering. With 6+ years of experience in product design, I enjoy turning complex ideas into simple, intuitive experiences. Today, I work across design, code and AI to take products from concept to production.
+I turn complex problems into products that work. I'm a designer who goes beyond the interface — working across product strategy, UX, engineering and AI to solve real-world problems. With 6+ years of experience building digital products across fintech, telecom, Web3 and enterprise, I enjoy getting close to the problem, understanding how things work and building solutions that make a difference.
 
-I believe great products aren't just designed. They're built.
-
----
-
-### A LITTLE ABOUT ME
-
-- 🎨 Passionate about design, interfaces and user experiences.
-- 💻 Building with modern frontend technologies.
-- 🤖 Exploring AI-powered development and intelligent workflows.
-- 🚀 Turning ideas into real-world products.
-- 🧩 Always curious about how things work.
+I don't believe design ends in Figma. I believe in getting hands-on, experimenting, building and shipping.
 
 ---
 
-### CURRENTLY EXPLORING
+### WHAT I'M EXPLORING
 
-AI-assisted development · Design Engineering · Product Architecture · AI Agents
+- Forward Deployed Design
+- AI-powered products and agents
+- Design engineering
+- Rapid prototyping and product development
+- Turning complex workflows into simple experiences
 
 ---
 
-### LET'S CONNECT
+### FIND ME
 
-[Portfolio](https://fowzanrazak.com) · [GitHub](https://github.com/)
+[Portfolio](https://fowzanrazak.com) · [GitHub](https://github.com/fowzanr)
